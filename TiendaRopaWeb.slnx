@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TiendaRopaWeb.Client/TiendaRopaWeb.Client.csproj" />
+  <Project Path="TiendaRopaWeb/TiendaRopaWeb.csproj" />
+</Solution>
